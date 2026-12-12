@@ -1,7 +1,7 @@
 
 cask "ecommander" do
-  version "1.0.9"
-  sha256 "2ae0e87463c3a0c87843432df7c80b2946f4898be6f45b66af0910c0e91e1480"
+  version "1.0.10"
+  sha256 "42f326c801651dcfd414be157b6541085af55d0dd9e000749fd4edf10a7b29f5"
 
   url "https://github.com/ebolax/eCommander/releases/download/v#{version}/ecommander-#{version}-macos-aarch64.dmg"
   name "eCommander"
