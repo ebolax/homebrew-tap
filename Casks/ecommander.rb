@@ -5,7 +5,7 @@ cask "ecommander" do
 
   url "https://github.com/ebolax/eCommander/releases/download/v#{version}/ecommander-#{version}-macos-aarch64.dmg"
   name "eCommander"
-  desc "Dual-pane file manager for macOS"
+  desc "Modern dual-pane file manager for macOS, built with Rust. SFTP/FTP, archives, integrated terminal and powerful file tools."
   homepage "https://github.com/ebolax/eCommander"
 
   depends_on arch: :arm64
