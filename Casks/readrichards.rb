@@ -1,7 +1,7 @@
 
 cask "readrichards" do
-  version "0.5.4"
-  sha256 "01952711e08018c2ce3cd44ed4a8d48b94754b57a36bc93c7b3655fe75f375dd"
+  version "1.0.0"
+  sha256 "d3a9fc7b1e719effff924081bcdab00abb9a3b1686e72b9af6f5188b4df586cc"
 
   url "https://github.com/ebolax/ReadRichards/releases/download/v#{version}/readrichards-#{version}-macos-aarch64.dmg"
   name "ReadRichards"
