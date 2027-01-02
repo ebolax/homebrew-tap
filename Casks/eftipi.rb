@@ -1,7 +1,7 @@
 
 cask "eftipi" do
-  version "1.0.0"
-  sha256 "70d310e42a994b61af550000991225bf749b77e514aac5ddeef8730770d30327"
+  version "1.0.1"
+  sha256 "4cb4de052aecc203422a28a82bd03c63cf124668098acf470e80387523366519"
 
   url "https://github.com/ebolax/eFTiPi/releases/download/v#{version}/eftipi-#{version}-macos-aarch64.dmg"
   name "eFTiPi"
